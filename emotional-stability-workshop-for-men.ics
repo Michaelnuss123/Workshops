@@ -1,0 +1,29 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//ICS Generator//EN
+CALSCALE:GREGORIAN
+METHOD:PUBLISH
+X-WR-TIMEZONE:Europe/Berlin
+BEGIN:VTIMEZONE
+TZID:Europe/Berlin
+X-LIC-LOCATION:Europe/Berlin
+END:VTIMEZONE
+BEGIN:VEVENT
+UID:evt-o5tzvbpvk-1771320901086@ics-gen
+DTSTAMP:20260217T093501Z
+DTSTART;TZID=Europe/Berlin:20260225T200000
+DTEND;TZID=Europe/Berlin:20260225T213000
+SUMMARY:Emotional Stability Workshop for men
+DESCRIPTION:Learn to control your emotional reactions in your relationship
+LOCATION:https://meet.google.com/kon-jihg-nsj
+ORGANIZER;CN=Michael Nuss & Max Freiler:mailto:info@michaelnuss.com
+X-MICROSOFT-ONLINEMEETINGCONFLINK:true
+BEGIN:VALARM
+ACTION:DISPLAY
+DESCRIPTION:Emotional Stability Workshop for men
+TRIGGER:-PT30M
+END:VALARM
+STATUS:CONFIRMED
+TRANSP:OPAQUE
+END:VEVENT
+END:VCALENDAR
